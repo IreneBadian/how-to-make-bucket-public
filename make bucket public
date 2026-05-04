@@ -1,0 +1,2 @@
+gsutil pap set inherited gs://irenebucket05
+gsutil iam ch allUsers:objectViewer gs://irenebucket05
